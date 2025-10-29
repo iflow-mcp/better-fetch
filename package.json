@@ -1,5 +1,5 @@
 {
-  "name": "better-fetch-mcp",
+  "name": "@iflow-mcp/better-fetch",
   "version": "1.0.0",
   "description": "Advanced MCP server for web scraping with nested URL fetching and intelligent markdown formatting",
   "type": "module",
